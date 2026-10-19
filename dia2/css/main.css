@@ -1,0 +1,32 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: rgb(168, 135, 85);
+}
+
+th, td {
+    border: 1px solid #ddc7b3;
+    padding: 8px;
+    text-align:left;
+}
+
+th {
+    background-color: rgb(181, 152, 115);
+    color: aliceblue;
+}
+
+tr:nth-child(even) {
+    background-color: rgb(245, 236, 220);
+}
+
+tr:hover {
+    background-color: rgb(174, 128, 217);
+}
+
+.container {
+    background-color: rgb(213, 204, 220);
+}

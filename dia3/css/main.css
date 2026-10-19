@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+
+    color: blueviolet
+}
+
+ .padre {
+    width: 250px;
+    height: 250px;
+    background-color: rgb(210, 195, 236);
+    margin: 100px;
+    padding: 200x auto;
+    border: 10px solid #55337b;
+
+ 
+ .hijo {
+    width: 50%;
+    height: 50%;
+    background-color: rgb(236, 205, 165);
+    margin: 50px auto;
+    padding: 50px;
+    border: 5px dotted #c80a0a;
+ }}
+
