@@ -163,7 +163,7 @@ img {
 .github a {
     display: inline-block;
     padding: 5px 6px;
-    color: #7e943b;
+    color: #92ad3e;
 }
 
 footer {
@@ -191,4 +191,5 @@ footer {
 .footer-link:hover {
     text-decoration: underline;
 }
+
 
