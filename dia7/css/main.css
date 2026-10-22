@@ -1,0 +1,194 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #4a3228;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: space-between;
+}
+
+ul {
+    list-style: none;
+}
+
+
+.encabezado,
+.contenido,
+.buttons,
+.footer-content {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+header {
+    background-color: #4a1f3d;
+    color: white;
+    padding: 16px;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icono {
+    font-size: 2rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+.nav-links a:hover {
+    background-color: #7a8b3c;
+    border-radius: 50px;
+}
+
+
+main {
+    background-color: #fff3e0;
+    padding: 24px 16px;
+    flex-grow: 1;
+}
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.recipes img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.gallery img {
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    margin: 50px auto;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.explicacion {
+    margin-top: 20px;
+    text-align: justify;
+    background-color: #e3aa9854;
+    border-radius: 20px;
+    padding: 16px;
+}
+
+.secciones {
+    margin-top: 20px;
+    text-align: justify;
+    background-color: #e3aa9854;
+    border-radius: 20px;
+    padding: 16px;
+}
+
+.secciones li {
+    margin-bottom: 10px;
+}
+
+.secciones p {
+    line-height: 1.6;
+}
+
+.secciones a {
+    display: inline-block;
+    padding: 5px 6px;
+    background-color: #7a8b3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+}
+
+.aspecto {
+    margin-top: 20px;
+    text-align: justify;
+    background-color: #e3aa9854;
+    border-radius: 20px;
+    padding: 16px;
+}
+
+.github {
+    margin-top: 20px;
+    text-align: justify;
+    background-color: #e3aa9854;
+    border-radius: 20px;
+    padding: 16px;
+}
+
+.github a {
+    display: inline-block;
+    padding: 5px 6px;
+    color: #7e943b;
+}
+
+footer {
+    background-color: #3b2f2f;
+    color: white;
+    padding: 16px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-link {
+    color: #f5d7b0;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
