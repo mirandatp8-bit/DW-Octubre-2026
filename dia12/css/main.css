@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  
+}
+.caja {
+  width: 150px;
+  height: 80px;
+  background-color: lightblue;
+  margin: 20px;
+}
+
+.movida {
+  position: relative;
+  left: 20px;
+  top: 10px;
+  background-color: orange;
+}
+
+.contenedor {
+  position: relative;
+  width: 400px;
+  height: 250px;
+  background-color: lightgray;
+  margin: 20px;
+}
+
+.esquina {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 40px;
+  background-color: tomato;
+}
+
+.zona-sticky {
+  height: 1500px;
+  background: linear-gradient(white, lightgreen);
+  margin: 20px;
+}
+
+.encabezado {
+  position: sticky;
+  top: 100px;
+  background-color: gold;
+  padding: 15px;
+}
