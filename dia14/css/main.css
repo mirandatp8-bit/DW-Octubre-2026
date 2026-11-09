@@ -1,0 +1,15 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+  min-height: 100vh;
+}
+
+.texto {
+  width: 200px;
+  text-wrap: pretty;
+  hyphens: auto;
+}
