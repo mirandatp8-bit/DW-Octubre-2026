@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+  height: 300vh;
+}
+
+p {
+  width: 50vw;
+  margin: 0 auto;
+  padding: 1rem;
+  font-size: 1.5rem;
+}
+
+.izquierda {
+  position: relative;
+  left: -25vw;
+  top: -50px;
+}
+
+.derecha {
+  position: relative;
+  left: 25vw;
+  top: 50px;
+}
