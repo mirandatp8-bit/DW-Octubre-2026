@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 { 
+    color: blueviolet
+}
+
+img {
+    width: 200px;
+    margin: 20px;
+}
+
+.blur {
+    filter: blur(5px);
+}
+
+.brightness {
+    filter: brightness(0.4);
+}
+
+.contrast {
+    filter: contrast(200%);
+}
+
+.drop-shadow {
+    filter: drop-shadow(16px 16px 20px rgb(0, 0, 0));
+}
+
+.grayscale {
+    filter: grayscale(50%);
+}
+
+.hue-rotate {
+    filter: hue-rotate(90deg);
+}
+
+.invert {
+    filter: invert(75%);
+}
+
+.opacity {
+    filter: opacity(25%);
+}
+
+.saturate {
+    filter: saturate(30%);
+}
+
+.sepia {
+    filter: sepia(60%);
+}
+
+.div-sombra {
+    width: 300px;
+    padding: 20px;
+    margin: 40px;
+    background-color: #fff;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-size: 150%;
+}
